@@ -15,7 +15,7 @@ from matplotlib.patches import Ellipse
 
 
 def sigma_ellipse(p, cov, n):
-    eig_vals, eig_vec = np.linalg.eig(cov)
+    eig_vals, eig_vec = np.linalg.eigh(cov)
     ang = math.atan2(eig_vec[:,0][1], eig_vec[:,0][0])/math.pi*180
     return Ellipse(p, width=2*n*math.sqrt(eig_vals[0]),height=2*n*math.sqrt(eig_vals[1]), angle=ang, fill=False, color="blue", alpha=0.5)
 
