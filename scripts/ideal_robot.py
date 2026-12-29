@@ -3,14 +3,19 @@
 
 # In[1]:
 
-
 import matplotlib
-matplotlib.use('nbagg')
+#matplotlib.use('nbagg')
 import matplotlib.animation as anm
 import matplotlib.pyplot as plt
 import math
 import matplotlib.patches as patches
 import numpy as np
+
+from IPython import get_ipython
+
+ip = get_ipython()
+if ip is not None:
+    ip.run_line_magic("matplotlib", "widget")
 
 
 # In[2]:
