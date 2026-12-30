@@ -10,7 +10,7 @@ pip install ipykernel notebook matplotlib scipy ipympl ipywidgets pandas seaborn
 python -m ipykernel install --user --name=lnpr --display-name "Python (.venv)"
 ```
 
-立ち上げは次のようにします
+Jupyter Notebookの立ち上げは次のコマンドを使います。
 
 ```bash
 python -m notebook
