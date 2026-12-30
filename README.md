@@ -7,6 +7,7 @@
 ## 動作する環境
 
 * Jupyter Notebook 7
+    * venvを使った実行方法: [SETTING_VENV.md](SETTING_VENV.md)
 * Jupyter Notebook 6までのコード: [jn6ブランチ](https://github.com/ryuichiueda/LNPR_BOOK_CODES/tree/jn6)にあります。
 
 

@@ -6,8 +6,8 @@
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
-pip install ipykernel notebook
-python -m ipykernel install --user --name=myenv --display-name "Python (.venv)"
+pip install ipykernel notebook matplotlib scipy ipympl ipywidgets pandas seaborn
+python -m ipykernel install --user --name=lnpr --display-name "Python (.venv)"
 ```
 
 立ち上げは次のようにします
