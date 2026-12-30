@@ -18,3 +18,7 @@
 * 完成したコードのみのリポジトリ: https://github.com/ryuichiueda/LNPR
 * 書籍で講義をするときのスライド: https://github.com/ryuichiueda/LNPR_SLIDES
 * 書籍、コードの正誤表: https://b.ueda.tech/?page=lnpr_typo
+
+## ライセンス
+
+* [MIT License](LICENSE.md)
