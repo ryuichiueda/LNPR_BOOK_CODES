@@ -10,7 +10,8 @@
 * Jupyter Notebook 6までのコード: [jn6ブランチ](https://github.com/ryuichiueda/LNPR_BOOK_CODES/tree/jn6)にあります。
 
 
-* **Pythonのモジュールのアップデート等でコードが動かない場合は、すぐ[@ryuichiueda](https://x.com/ryuichiueda)まで、ログを添えて教えていただけると幸いです。**
+* **Pythonのモジュールのアップデート等でコードが動かない場合は、こちらのissueかプルリクエスト、あるいは[@ryuichiueda](https://x.com/ryuichiueda)まで**
+    * ログなど状況の分かるデータを添えて教えていただけると幸いです
 
 ## 他のリソース
 
